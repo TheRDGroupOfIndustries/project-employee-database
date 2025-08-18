@@ -1,0 +1,77 @@
+/* Main container */
+.employee-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+/* Group container for selects */
+.filters-select-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Styling the dropdown */
+.filter-select {
+  background-color: #efede7ff; /* matches your card background */
+  width: 150px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  color: #333;
+  font-size: 14px;
+  padding: 6px 10px;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+/* Hover effect with theme color */
+.filter-select:hover {
+  border-color: #7b4dd2;
+  box-shadow: 0 0 6px rgba(123, 77, 210, 0.4);
+}
+
+/* Focus style for accessibility */
+.filter-select:focus {
+  outline: none;
+  border-color: #7b4dd2;
+  box-shadow: 0 0 6px rgba(123, 77, 210, 0.6);
+}
+
+/* RESPONSIVENESS */
+
+/* On medium screens, make them a bit wider */
+@media (max-width: 992px) {
+  .filter-select {
+    width: 180px;
+    font-size: 14px;
+  }
+}
+
+/* On small tablets / large phones */
+@media (max-width: 768px) {
+  .filters-select-group {
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .filter-select {
+    width: 48%;
+    min-width: 140px;
+  }
+}
+
+/* On small phones */
+@media (max-width: 480px) {
+  .filters-select-group {
+    flex-direction: column;
+    width: 100%;
+  }
+  .filter-select {
+    width: 100%;
+  }
+}

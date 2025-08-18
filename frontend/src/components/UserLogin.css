@@ -1,0 +1,98 @@
+/* Page container */
+.login-page {
+  background-color: #E8E4F3;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Card style */
+.login-card {
+  width: 22rem;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Title */
+.login-title {
+  color: #333;
+  font-weight: 600;
+}
+
+/* Labels */
+.login-label {
+  color: #666;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Input fields */
+.login-input {
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  padding: 12px 16px;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+.login-input:focus {
+  border-color: #A594C4;
+  box-shadow: 0 0 0 2px rgba(165, 148, 196, 0.3);
+}
+
+/* Button */
+.login-btn {
+  background-color: #7b4dd2ff !important;
+  border-color: #7b4dd2ff !important;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.login-btn:hover {
+  background-color: #9485B8 !important;
+  border-color: #9485B8 !important;
+  transform: translateY(-1px);
+}
+
+/* Divider */
+.login-divider {
+  margin: 20px 0;
+  border-color: #e0e0e0;
+}
+
+/* Error text */
+.login-error {
+  font-size: 14px;
+}
+
+/* Switch account link */
+.login-switch {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Link styling */
+.login-link {
+  color: #7b4dd2ff !important;
+  text-decoration: none;
+  font-weight: 500;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-card {
+    width: 100%;
+    padding: 15px;
+  }
+}
+
+

@@ -1,0 +1,61 @@
+.update-employee-form {
+  background: #faf9f6;
+  padding-bottom: 1rem;
+  border-radius: 12px;
+}
+
+/* Labels */
+.update-employee-form label {
+  font-weight: 500;
+  color: #444;
+}
+
+/* Select & inputs */
+.update-employee-form select,
+.update-employee-form input {
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  padding: 8px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.update-employee-form select:focus,
+.update-employee-form input:focus {
+  border-color: #a594c4;
+  box-shadow: 0 0 0 2px rgba(165, 148, 196, 0.3);
+}
+
+/* Purple theme done button - matches rest of app */
+.btn-done {
+  background-color: #9a7cd3 !important;
+  border-color: #9a7cd3 !important;
+  color: white !important;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-done:hover {
+  background-color: #7b4dd2 !important;
+  border-color: #7b4dd2 !important;
+  transform: scale(1.05);
+}
+
+/* Unified button size */
+.btn-action {
+  min-width: 110px;
+  padding: 8px 18px;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Responsive column adjustments */
+@media (max-width: 768px) {
+  .update-employee-form {
+    padding: 0.8rem;
+  }
+  .update-employee-form .col-md-6,
+  .update-employee-form .col-md-4 {
+    margin-bottom: 12px;
+  }
+}

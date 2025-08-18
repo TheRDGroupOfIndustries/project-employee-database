@@ -1,0 +1,133 @@
+.role-form-container {
+  background-color: #faf9f6;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Add Role Form */
+.add-role-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.add-role-form input {
+  max-width: 250px;
+  flex: 1;
+}
+
+/* Table Styles */
+.table-wrapper {
+  overflow-x: auto; /* ✅ Horizontal scroll on small screens */
+}
+
+.role-table {
+  border: 1px solid #ccc; /* ✅ Outer border only */
+  border-collapse: collapse;
+  min-width: 300px;
+  background-color: white;
+}
+
+.role-table th,
+.role-table td {
+  padding: 8px 12px;
+  border: none; /* Remove inner borders */
+}
+
+.role-table th {
+  background-color: #ede8fa;
+  font-weight: 500;
+  color: #555;
+  text-align: left;
+}
+
+/* Actions Cell */
+.actions-cell {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* Buttons */
+.btn-accent {
+  background-color: #7b4dd2;
+  border: none;
+  color: white;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-accent:hover {
+  background-color: #693ac2;
+}
+
+.btn-soft {
+  background-color: #f1f1f1;
+  color: #333;
+  border: none;
+}
+
+.btn-soft:hover {
+  background-color: #e2e2e2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .role-form-container {
+    padding: 0.8rem;
+  }
+
+  .role-table {
+    font-size: 14px;
+  }
+
+  .add-role-form input {
+    max-width: 100%;
+  }
+
+  .actions-cell {
+    flex-direction: column;
+  }
+}
+
+
+/* Buttons - Bigger & More Padding */
+.btn-accent,
+.btn-soft,
+.btn-danger {
+  font-size: 0.95rem;         /* slightly bigger text */
+  padding: 6px 14px;          /* more vertical and horizontal padding */
+  border-radius: 6px;         /* keep smooth corners */
+}
+
+.btn-accent:hover {
+  background-color: #693ac2;
+}
+
+.btn-soft {
+  background-color: #f1f1f1;
+  color: #333;
+  border: none;
+}
+
+.btn-soft:hover {
+  background-color: #e2e2e2;
+}
+
+/* Add visible spacing between all action buttons */
+.actions-cell button {
+  margin-right: 6px;
+}
+
+/* On mobile, buttons stack with vertical gap */
+@media (max-width: 768px) {
+  .actions-cell {
+    flex-direction: column;
+    gap: 6px; /* spacing between stacked buttons */
+  }
+  .actions-cell button {
+    margin-right: 0;
+  }
+}

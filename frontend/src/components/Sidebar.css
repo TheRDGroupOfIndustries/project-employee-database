@@ -1,0 +1,130 @@
+/* Wrapper sidebar */
+.cdb-custom-sidebar {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  background: #FAF9F6 !important;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+  border-right: 1px solid #EDEDED;
+  height: 100vh;
+}
+
+/* Header styling */
+.cdb-custom-header {
+  padding: 0 10px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #7b4dd2ff;
+  background: transparent;
+  display: block;
+}
+
+/* Header content container */
+.cdb-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* pushes icon to far right */
+  height: 100%;
+  width: 100%;
+}
+
+/* Header title text */
+.cdb-header-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Hamburger icon in header */
+.cdb-header-content .fa-bars {
+  font-size: 1.25rem;
+  margin-left: 12px; /* space between text and hamburger */
+}
+
+/* Menu items */
+.cdb-custom-menu-item {
+  padding: 10px 18px !important;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #23234F !important;
+  transition: background 0.2s ease, color 0.2s ease;
+  margin: 4px 8px;
+  display: flex;
+  align-items: center;
+  min-height: 42px;
+}
+
+.cdb-custom-menu-item i,
+.cdb-custom-menu-item svg {
+  font-size: 1rem;
+}
+
+/* Hover & active states */
+.cdb-custom-menu-item:hover {
+  background: #E2E2EB !important;
+  color: #1E1E40 !important;
+}
+
+.cdb-custom-menu-item.active {
+  background: #E2E2EB !important;
+  color: #1E1E40 !important;
+  font-weight: 500;
+}
+
+/* Logout menu item color */
+.logout-red {
+  color: red !important;
+}
+
+/* Footer styling */
+.cdb-custom-footer {
+  font-size: 13px;
+  color: #888;
+  text-align: center;
+  padding: 20px 5px;
+}
+
+/* COLLAPSED MODE: Center the icon perfectly */
+.sidebar-collapsed .cdb-custom-menu-item {
+  justify-content: center;
+  padding: 10px 0 !important;
+}
+
+.sidebar-collapsed .cdb-custom-menu-item i,
+.sidebar-collapsed .cdb-custom-menu-item svg {
+  margin: 0;
+  display: block;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cdb-custom-sidebar {
+    position: fixed;
+    z-index: 2000;
+    height: 100%;
+  }
+  .cdb-custom-footer {
+    font-size: 12px;
+  }
+}
+
+/* Ensure the header content fills the full height and centers items */
+.sidebar-collapsed .cdb-custom-header {
+  display: flex;
+  align-items: center;        /* Vertically center */
+  justify-content: center;    /* Horizontally center */
+  height: 64px;               /* Match sidebar header height */
+  padding: 0;                 /* Remove inner padding that offsets it */
+}
+
+/* Only show the icon in collapsed mode */
+.sidebar-collapsed .cdb-header-content {
+  justify-content: center;
+  width: 100%;
+}
+
+/* Remove any default spacing on the icon */
+.sidebar-collapsed .cdb-header-content .fa-bars {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+

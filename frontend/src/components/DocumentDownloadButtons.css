@@ -1,0 +1,25 @@
+.btn-theme {
+  background-color: #7b4dd2; /* valid 6-character hex */
+  color: white;             /* white text */
+  border: 1px solid #7b4dd2;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+}
+
+.btn-theme:hover,
+.btn-theme:focus {
+  background-color: #9479ca;  /* lighter purple */
+  border-color: #9479ca;
+  color: white;
+  text-decoration: none;
+  outline: none;
+}
+
+.btn-theme i {
+  font-size: 1rem;
+}
