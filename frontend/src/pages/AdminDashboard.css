@@ -1,0 +1,174 @@
+.admin-dashboard {
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.dashboard-header {
+  background-color: #faf9f6;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border: 1px solid #e9ecef;
+}
+
+.dashboard-title .highlight {
+  color: #7b4dd2ff;
+}
+
+.dashboard-subtitle {
+  font-size: 14px;
+}
+
+.btn-primary-style {
+    background-color: #8662cc;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+    color: white;
+    border: none;
+    white-space: nowrap;
+}
+
+.btn-primary-style:hover {
+    background-color: #9a7cd3ff;
+}
+
+.btn-secondary-style {
+  background-color: #faf9f6;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 500;
+  color: #666;
+  border: 1px solid #e9ecef;
+  white-space: nowrap;
+}
+
+.stats-container {
+  width: 100%;
+}
+
+.stats-card {
+  background-color: #faf9f6;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  flex: 1 1 200px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.stats-card h6 {
+  color: #666;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.stats-card h2 {
+  color: #333;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.dashboard-modal {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.btn-div {
+  padding: 15px 20px;
+  gap: 10px;
+}
+
+.dashboard-filters {
+  background-color: #faf9f6;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.employee-link {
+  text-decoration: none;
+  color: inherit;
+  width: 100%;
+}
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  /* Keep buttons in one row with wrapping */
+  .dashboard-buttons {
+    flex-direction: row !important;
+    flex-wrap: wrap;         /* allow wrapping if needed */
+    gap: 8px;
+  }
+  .dashboard-buttons > * {
+    flex: 1 1 auto;          /* allow buttons to shrink/grow evenly */
+    min-width: calc(33.333% - 8px); /* roughly 3 buttons per row on small screens */
+    text-align: center;      /* center text in buttons */
+  }
+
+  /* Make stats cards smaller and fit multiple per row */
+  .stats-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .stats-container > .stats-card {
+    flex: 1 1 calc(33.333% - 8px); /* three per row */
+    min-width: 120px;              /* so they don’t get too tiny */
+    margin-bottom: 10px;
+    padding: 12px;                  /* reduce padding for mobile */
+  }
+  .stats-card h6 {
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+  .stats-card h2 {
+    font-size: 1.2rem;
+  }
+}
+
+
+.dashboard-header > .d-flex.justify-content-between {
+  width: 100%;
+}
+
+.dashboard-buttons {
+  margin-left: auto;
+  gap: 10px;
+  flex-wrap: nowrap !important; /* prevent wrapping */
+  display: flex;
+  align-items: center;
+}
+
+
+/* Base styles for buttons container (desktop and larger tablets) */
+.dashboard-buttons {
+  margin-left: auto;
+  gap: 10px;
+  flex-wrap: nowrap; /* allow nowrap on large screens */
+  display: flex;
+  align-items: center;
+}
+
+/* Responsive styles for small devices */
+@media (max-width: 768px) {
+  .dashboard-buttons {
+    flex-wrap: wrap !important; /* allow wrapping on small screens */
+    justify-content: flex-end;   /* keep buttons aligned right */
+  }
+
+  /* Make buttons expand and fit nicely */
+  .dashboard-buttons > * {
+    flex: 1 1 100%;               /* buttons full width on mobile */
+    min-width: 0;                 /* override min width */
+    margin-bottom: 8px;           /* spacing between buttons */
+    text-align: center;
+  }
+}

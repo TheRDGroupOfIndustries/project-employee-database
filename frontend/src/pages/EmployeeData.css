@@ -1,0 +1,97 @@
+.employee-card {
+  background: #faf9f6;
+  border-radius: 12px;
+  padding: 20px;
+  border: none;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.no-profile-pic {
+  width: 150px;
+  height: 150px;
+  background: #6c757d;
+  color: white;
+  border-radius: 50%;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info-item {
+  border: 1px solid #e9ecef;
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+  height: 100%;
+}
+
+/* Base style for all action buttons */
+.btn-action {
+  min-width: 110px;
+  padding: 8px 18px;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Edit button - green */
+.btn-edit-toggle {
+  background-color: #28a745 !important;
+  border-color: #28a745 !important;
+  color: white !important;
+}
+.btn-edit-toggle:hover {
+  background-color: #218838 !important;
+  border-color: #218838 !important;
+}
+
+/* Done/Confirm - purple theme */
+.btn-done {
+  background-color: #9a7cd3 !important;
+  border-color: #9a7cd3 !important;
+  color: white !important;
+}
+.btn-done:hover {
+  background-color: #7b4dd2 !important;
+  border-color: #7b4dd2 !important;
+}
+
+/* Soft button - cancel/close */
+.btn-soft {
+  background-color:  #333 !important;
+  color: #f1f1f1  !important;
+  border: none !important;
+}
+.btn-soft:hover {
+  background-color: #e2e2e2 !important;
+  color:  #333 !important;
+}
+
+@media (max-width: 768px) {
+  .profile-img,
+  .no-profile-pic {
+    width: 100px;
+    height: 100px;
+    font-size: 1.5rem;
+  }
+  .info-item {
+    padding: 0.8rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .col-sm-6.col-md-4 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+

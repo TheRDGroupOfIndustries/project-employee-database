@@ -29,7 +29,8 @@ export default function Login() {
   };
 
   return (
-    <Container className="d-flex justify-content-center align-items-center vh-100">
+<Container fluid className="d-flex justify-content-center align-items-center vh-100" style={{ backgroundColor: "#E8E4F3" }}>
+
       {isEmp ? (
         <EmpLogin onSwitch={switchUser} currentText={currentUserText} />
       ) : (

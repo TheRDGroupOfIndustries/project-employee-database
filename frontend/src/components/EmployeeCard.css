@@ -1,6 +1,78 @@
+.emp-card {
+  background: #faf9f6;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
 .emp-card:hover {
-    transition: 0.3s ease-in-out;
-    transform: scale(1.050);
-    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
-    cursor: pointer;
+  transform: scale(1.05);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+}
+
+.profile-img1 {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border: 2px solid #e0e0e0;
+  margin-right: 15px;
+  flex-shrink: 0;
+}
+
+.emp-card-title {
+  font-size: 1.05rem;
+  margin: 0;
+  font-weight: 600;
+  color: #333;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.emp-card-info {
+  font-size: 0.92rem;
+  color: #555;
+  display: flex;
+  align-items: center;
+}
+
+.emp-card-info i {
+  color: #6c63ff;
+  margin-right: 5px;
+  font-size: 1.1rem;
+}
+
+.emp-label {
+  color: #222;
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .emp-card {
+    padding: 12px;
+  }
+
+  .profile-img1 {
+    width: 50px;
+    height: 50px;
+    margin-right: 12px;
+  }
+
+  .emp-card-title {
+    font-size: 1rem;
+  }
+
+  .emp-card-info {
+    font-size: 0.9rem;
+  }
+
+  .emp-card-info i {
+    font-size: 1rem;
+  }
 }

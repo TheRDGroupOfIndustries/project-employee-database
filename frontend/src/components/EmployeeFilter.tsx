@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
-import { Form, InputGroup } from "react-bootstrap";
+import { Form } from "react-bootstrap";
 import http from "../api/https";
+import "./EmployeeFilters.css"; // ✅ Import CSS file
 
 interface EmployeeFiltersProps {
   onSortChange: (criteria: string) => void;
@@ -28,14 +29,11 @@ const EmployeeFilters = ({
   }, []);
 
   return (
-    <div className="d-flex flex-wrap gap-3 my-3 justify-content-between align-items-center">
-      {/* <InputGroup style={{ maxWidth: "300px" }}>
-        <Form.Control placeholder="Search by name or code..." disabled />
-      </InputGroup> */}
-
-      <div className="d-flex gap-2 align-items-center">
+    <div className="employee-filters">
+      <div className="filters-select-group">
+        {/* Sort Dropdown */}
         <Form.Select
-          style={{ width: "150px" }}
+          className="filter-select"
           onChange={(e) => onSortChange(e.target.value)}
         >
           <option value="name">Sort name</option>
@@ -43,8 +41,9 @@ const EmployeeFilters = ({
           <option value="role">Sort by role</option>
         </Form.Select>
 
+        {/* Role Filter Dropdown */}
         <Form.Select
-          style={{ width: "150px" }}
+          className="filter-select"
           value={roleFilter}
           onChange={(e) => onRoleFilterChange(e.target.value)}
         >

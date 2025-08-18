@@ -1,0 +1,95 @@
+/* Page container */
+.emp-login-page {
+  background-color: #E8E4F3;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Card */
+.emp-login-card {
+  width: 22rem;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.emp-login-title {
+  color: #333;
+  font-weight: 600;
+}
+
+/* Label */
+.emp-login-label {
+  color: #666;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Input field */
+.emp-login-input {
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  padding: 12px 16px;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.emp-login-input:focus {
+  border-color: #A594C4;
+  box-shadow: 0 0 0 2px rgba(165, 148, 196, 0.3);
+}
+
+/* Error text */
+.emp-login-error {
+  font-size: 14px;
+}
+
+/* Button */
+.emp-login-btn {
+  background-color: #7b4dd2ff !important;
+  border-color: #7b4dd2ff !important;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.emp-login-btn:hover {
+  background-color: #9485B8 !important;
+  border-color: #9485B8 !important;
+  transform: translateY(-1px);
+}
+
+/* Divider */
+.emp-login-divider {
+  margin: 20px 0;
+  border-color: #e0e0e0;
+}
+
+/* Switch login text */
+.emp-login-switch {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Link */
+.emp-login-link {
+  color: #7b4dd2ff !important;
+  text-decoration: none;
+  font-weight: 500;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .emp-login-card {
+    width: 100%;
+    padding: 15px;
+  }
+}

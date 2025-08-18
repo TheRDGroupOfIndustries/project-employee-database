@@ -1,0 +1,102 @@
+.dept-form-container {
+  background-color: #faf9f6;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Add Department Form */
+.add-dept-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.add-dept-form input {
+  max-width: 250px;
+  flex: 1;
+}
+
+/* Table Styles */
+.table-wrapper {
+  overflow-x: auto; /* ✅ Scroll table on small screens */
+}
+
+.dept-table {
+  border: 1px solid #ccc; /* Outer border only */
+  border-collapse: collapse;
+  min-width: 300px;
+  background-color: white;
+}
+
+.dept-table th,
+.dept-table td {
+  padding: 8px 12px;
+  border: none; /* No inner borders */
+}
+
+.dept-table th {
+  background-color: #ede8fa;
+  font-weight: 500;
+  color: #555;
+  text-align: left;
+}
+
+/* Actions */
+.actions-cell {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px; /* Space between buttons */
+}
+
+/* Buttons - bigger size */
+.btn-accent,
+.btn-soft,
+.btn-danger {
+  font-size: 0.95rem;
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+
+.btn-accent {
+  background-color: #7b4dd2;
+  color: white;
+  border: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-accent:hover {
+  background-color: #693ac2;
+}
+
+.btn-soft {
+  background-color: #f1f1f1;
+  color: #333;
+  border: none;
+}
+
+.btn-soft:hover {
+  background-color: #e2e2e2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dept-form-container {
+    padding: 0.8rem;
+  }
+
+  .dept-table {
+    font-size: 14px;
+  }
+
+  .add-dept-form input {
+    max-width: 100%;
+  }
+
+  .actions-cell {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
